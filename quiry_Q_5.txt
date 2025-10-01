@@ -8,4 +8,5 @@ CREATE TABLE products (
     price DECIMAL(10,2) NOT NULL,
     quantity INT NOT NULL,
     category VARCHAR(50) NOT NULL
+
 );
